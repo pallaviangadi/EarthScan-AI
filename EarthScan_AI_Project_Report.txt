@@ -1,0 +1,61 @@
+
+========================================
+          EARTHSCAN AI
+ Satellite Data Anomaly Detection System
+========================================
+
+1. PROJECT OVERVIEW
+
+EarthScan AI uses satellite-derived vegetation
+data and machine learning to identify unusual
+changes in vegetation patterns.
+
+2. DATASET INFORMATION
+
+Satellite Product: MODIS MOD13Q1
+Study Area: Bengaluru region
+Observation Count: 46
+
+3. MACHINE LEARNING MODEL
+
+Algorithm: Isolation Forest
+Contamination Parameter: 0.05
+
+4. MODEL RESULTS
+
+Total Observations: 46
+Normal Observations: 43
+Flagged Anomalies: 3
+Anomaly Percentage: 6.52%
+
+Average NDVI: 0.3790
+
+5. INTERPRETATION
+
+The model identified 3 unusual
+observations among 46 observations.
+
+These observations require further investigation.
+They do not automatically prove vegetation damage
+or environmental degradation.
+
+6. LIMITATIONS
+
+- The study covers one geographic region.
+- The dataset covers a limited observation period.
+- Cloud and pixel-quality filtering needs further
+  validation.
+- Model predictions require comparison with
+  independent environmental evidence.
+
+7. FUTURE IMPROVEMENTS
+
+- Add rainfall and temperature information.
+- Improve satellite pixel-quality filtering.
+- Test additional anomaly detection algorithms.
+- Expand the study to multiple geographic regions.
+- Develop an interactive monitoring dashboard.
+
+========================================
+              END OF REPORT
+========================================
